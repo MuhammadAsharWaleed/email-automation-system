@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Generated at runtime — not part of the source project
+campaign_log.db
+report.png
+sample_recipients.csv
+
+# Never commit real credentials
+.env
+
+# Environments
+.venv/
+venv/
+env/
+
+# OS/editor cruft
+.DS_Store
+.vscode/
+.idea/

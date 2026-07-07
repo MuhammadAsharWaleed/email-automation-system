@@ -1,0 +1,13 @@
+Subject: {{name}}, following up on your {{product}} order
+
+Hi {{name}},
+
+Just checking in about your recent {{product}} order from {{company}}.
+Everything should have arrived by now — if it hasn't, or if anything
+looks off, just reply here and we'll sort it out right away.
+
+We'd also love a quick review if you have 30 seconds to spare.
+
+Thanks again for your business!
+
+— {{company}}
